@@ -1,0 +1,5 @@
+{
+  "name": "Clínica Saúde e Bem-Estar Tramandaí",
+  "description": "Site institucional moderno para a Clínica Saúde e Bem-Estar em Tramandaí - RS. Agende sua consulta com excelência e cuidado.",
+  "requestFramePermissions": ["geolocation"]
+}
