@@ -54,7 +54,7 @@ const Navbar = () => {
           <div className="w-10 h-10 bg-primary rounded-lg flex items-center justify-center text-white">
             <HeartPulse size={24} />
           </div>
-          <div className="flex flex-col">
+          <div className="flex flex-col notranslate">
             <span className={`font-display font-bold text-xl leading-none ${isScrolled ? 'text-primary' : 'text-white'}`}>Saúde & Bem-Estar</span>
             <span className={`text-[10px] uppercase tracking-widest font-semibold ${isScrolled ? 'text-slate-500' : 'text-white/80'}`}>Tramandaí</span>
           </div>
@@ -483,7 +483,7 @@ const Contact = () => {
       </div>
 
       <div className="border-t border-white/10 py-8 text-center text-white/40 text-sm">
-        <p>&copy; {new Date().getFullYear()} Clínica Saúde e Bem-Estar Tramandaí. Todos os direitos reservados.</p>
+        <p>&copy; {new Date().getFullYear()} <span className="notranslate">Clínica Saúde e Bem-Estar Tramandaí</span>. Todos os direitos reservados.</p>
       </div>
     </section>
   );
