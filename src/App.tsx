@@ -149,9 +149,9 @@ const Hero = () => {
         <div className="grid grid-cols-4 gap-6">
           {[
             { label: 'Especialidades', value: '15+' },
-            { label: 'Pacientes Felizes', value: '10k+' },
+            { label: 'Pacientes Felizes', value: '2 mil+' },
             { label: 'Anos de Experiência', value: '4+' },
-            { label: 'Exames Realizados', value: '50k+' },
+            { label: 'Exames Realizados', value: '3 mil+' },
           ].map((stat, i) => (
             <motion.div 
               key={i}
